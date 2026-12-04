@@ -1,0 +1,20 @@
+{
+  "name": "spacy_pkuseg",
+  "package": "spacy_pkuseg",
+  "version": "1.0.0",
+  "title": "مكتبة spacy_pkuseg — مكتبة spacy_pkuseg للغة APL للغة APL",
+  "description": "مكتبة spacy_pkuseg للغة APL. كلمات عربية للغة APL تلف حزمة spacy_pkuseg.",
+  "entry": "spacy_pkuseg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spacy_pkuseg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spacy_pkuseg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spacy_pkuseg"
+}
